@@ -2,7 +2,7 @@
 * I'm currently focusing on Machine Learning, Generative AI, and Distributed Systems.
 * I actively contribute to open-source projects, listed below.
 
-<h1 align="center">Open Source Contributions to Ray & KubeRay</h1>
+<h1 align="center">Open Source Contributions at Ray & KubeRay</h1>
 
 **Merged PRs:** https://github.com/search?q=is%3Apr+author%3A400Ping+org%3Aray-project+is%3Amerged++&type=pullrequests&state=closed  
 
