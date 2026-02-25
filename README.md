@@ -1,4 +1,4 @@
-* I'm an undergraduate student in the Department of Electrical Engineering at Yuan Ze University.
+* I'm an undergraduate student at Yuan Ze University.
 * I'm currently focusing on Machine Learning, Generative AI, and Distributed Systems.
 * I actively contribute to open-source projects, listed below.
 
